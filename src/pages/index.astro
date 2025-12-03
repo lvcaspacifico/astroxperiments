@@ -1,0 +1,57 @@
+---
+import "../styles/global.css";
+
+import PlaneSVG from "../assets/test.svg"
+import HungryPNG from "../assets/hungry.png"
+import SocialMediaSection from "../components/SocialMediaSection.astro";
+
+import { Image } from "astro:assets"
+
+const name = "Hello, Astro ✨"
+
+const socialMediaProfiles = [
+	{
+		title: "Facebook",
+		icon: PlaneSVG
+	},
+	{
+		title: "Instagram",
+		icon: PlaneSVG
+	},
+	{
+		title: "Twitter",
+		icon: PlaneSVG
+	},
+]
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+	</head>
+	<body>
+		<h1 class="text-5xl font-bold">{name}</h1>
+		<SocialMediaSection
+			socialMediaProfiles={socialMediaProfiles}
+		/>
+		<h2>Test heading</h2>
+		<h2>Test heading</h2>
+		<h3>Test heading</h3>
+		<h2>Test heading</h2>
+		<h3>Test heading</h3>
+		<h3>Test heading</h3>
+		<h3>Test heading</h3>
+		<h4>Test heading</h4>
+		<h6>Test heading</h6> 
+		<h5>Test heading</h5>
+		<section>
+			<h2>Test heading</h2>
+		</section>
+		<img src={HungryPNG.src}>
+	</body>
+</html>

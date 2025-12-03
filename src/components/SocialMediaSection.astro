@@ -1,0 +1,27 @@
+---
+import type { SvgComponent } from "astro/types";
+
+
+interface SocialMediaProfile {
+    title: string;
+    icon: SvgComponent;
+}
+
+interface Props {
+    socialMediaProfiles: SocialMediaProfile[]
+}
+
+const { socialMediaProfiles } = Astro.props as Props;
+---
+<section class="flex gap-4">
+    {
+        socialMediaProfiles.map((profile) => (
+            <div aria-label={profile.title}>
+                <profile.icon 
+                width={45} 
+                stroke="#f10293"/>
+                <h2>{profile.title}</h2>
+            </div>
+        ))
+    }
+</section>

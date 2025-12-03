@@ -1,0 +1,46 @@
+---
+import "../../styles/global.css";
+
+import PlaneSVG from "../../assets/test.svg"
+import SocialMediaSection from "../../components/SocialMediaSection.astro";
+
+const name = "Hello, Astro ✨"
+
+const socialMediaProfiles = [
+	{
+		title: "Facebook",
+		icon: PlaneSVG
+	},
+	{
+		title: "Instagram",
+		icon: PlaneSVG
+	},
+	{
+		title: "Twitter",
+		icon: PlaneSVG
+	},
+]
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+	</head>
+	<body>
+		<h1 class="text-5xl font-bold">{name}</h1>
+		<h1>Welcome to the Second Page</h1>
+		<SocialMediaSection
+			socialMediaProfiles={socialMediaProfiles}
+		/>
+		<h2>Test heading</h2>
+		<h2>Test heading</h2>
+		<h2>Test heading</h2>
+		<h2>Test heading</h2>
+		<h1>Test heading</h1>
+	</body>
+</html>

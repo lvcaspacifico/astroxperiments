@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+h1, h2, h3, h4, h5, h6 {
+  outline: 2px dashed;
+  padding: 4px 6px;
+  margin: 6px 0;
+  font-weight: bold !important;
+  background: rgba(255, 255, 0, 0.15);
+}
+
+h1 { outline-color: #13c713; background-color: rgba(19, 199, 19, 0.18); }
+h2 { outline-color: #8dd813; background-color: rgba(141, 216, 19, 0.18); }
+h3 { outline-color: #d8d813; background-color: rgba(216, 216, 19, 0.18); }
+h4 { outline-color: #d8a813; background-color: rgba(216, 168, 19, 0.18); }
+h5 { outline-color: #d86f13; background-color: rgba(216, 111, 19, 0.18); }
+h6 { outline-color: #d81313; background-color: rgba(216, 19, 19, 0.18); }
